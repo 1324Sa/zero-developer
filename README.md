@@ -34,4 +34,4 @@ Optional secrets for wider Saudi/Gulf coverage: `JOOBLE_API_KEY` (the bare key o
 - On every push, GitHub Actions builds the APK and publishes it as a release (`.github/workflows/android-apk.yml`).
 
 ## Link check
-Each update also checks every link in `public/directory.json` and publishes the result at `/data/links.json` (ok / blocked by the site / broken).
+Each update also checks every link in `public/directory.json` and publishes the result at `/data/links.json` (ok / blocked by the site / unreachable from abroad / broken).

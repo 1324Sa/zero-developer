@@ -1,7 +1,8 @@
 // Checks every link in public/directory.json and writes public/data/links.json.
 // ok      = the page answered normally
 // blocked = the site refuses automated checks (401/403/429/503); usually fine in a browser
-// broken  = page not found (404/410) or the site could not be reached — these need fixing
+// unreachable = no answer from GitHub's US servers (timeout / DNS); many Saudi sites block foreign traffic, so check these from Saudi Arabia
+// broken  = page not found (404/410) or another error page — these need fixing
 //
 // Run: node scripts/check-links.mjs
 
@@ -23,7 +24,7 @@ async function check(url) {
     if ([401, 403, 405, 429, 503].includes(status)) return { status, result: "blocked" };
     return { status, result: "broken" };
   } catch (e) {
-    return { status: 0, result: "broken", error: String(e.cause?.code || e.message).slice(0, 80) };
+    return { status: 0, result: "unreachable", error: String(e.cause?.code || e.message).slice(0, 80) };
   }
 }
 
@@ -36,10 +37,10 @@ await Promise.all(Array.from({ length: 8 }, async () => {
   }
 }));
 
-const order = { broken: 0, blocked: 1, ok: 2 };
+const order = { broken: 0, unreachable: 1, blocked: 2, ok: 3 };
 results.sort((a, b) => order[a.result] - order[b.result] || a.section.localeCompare(b.section));
 const count = (r) => results.filter((x) => x.result === r).length;
-const summary = { checked: new Date().toISOString(), total: results.length, ok: count("ok"), blocked: count("blocked"), broken: count("broken") };
+const summary = { checked: new Date().toISOString(), total: results.length, ok: count("ok"), blocked: count("blocked"), unreachable: count("unreachable"), broken: count("broken") };
 await mkdir(new URL("../public/data/", import.meta.url), { recursive: true });
 await writeFile(new URL("../public/data/links.json", import.meta.url), JSON.stringify({ ...summary, links: results }, null, 1));
 console.log(JSON.stringify(summary));
