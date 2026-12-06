@@ -16,6 +16,7 @@ const MAX_AGE_DAYS = 90;
 const UA = "ZeroDeveloper/1.0 (+https://github.com/1324Sa/zero-developer)";
 const env = process.env;
 const report = {};
+const diagnostics = {};
 
 async function getJSON(url, opts = {}, retry = true) {
   const res = await fetch(url, {
@@ -242,34 +243,55 @@ const JOOBLE_SEARCHES = [
   ["graduate scheme", "United Kingdom"], ["internship", "Germany"],
 ];
 // The secret may hold the bare key or the full API address (https://jooble.org/api/<key>).
+// Only the key's shape (never the key) is written to the report, so a mistyped key can be spotted.
 function joobleKey() {
+  const from = env.JOOBLE_API_KEY ? "JOOBLE_API_KEY" : env.JOOBLE_API_KEY_SA ? "JOOBLE_API_KEY_SA" : null;
   let v = String(env.JOOBLE_API_KEY || env.JOOBLE_API_KEY_SA || "").trim().replace(/^["']|["']$/g, "");
-  const m = v.match(/jooble\.org\/api\/([^/?#\s]+)/i);
-  if (m) v = m[1];
-  return v.replace(/[/\s]+$/g, "");
+  const m = v.match(/(?:https?:\/\/)?([a-z.]*jooble\.org)\/api\/([^/?#\s]+)/i);
+  const shape = { secret: from, wasAddress: !!m, addressHost: m ? m[1].toLowerCase() : undefined };
+  if (m) v = m[2];
+  v = v.replace(/[/\s]+$/g, "");
+  Object.assign(shape, {
+    length: v.length,
+    looksLikeJoobleKey: /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(v),
+    hasSpacesOrOddCharacters: /[^0-9a-z-]/i.test(v),
+  });
+  return { key: v, shape };
 }
 
 async function jooble() {
-  const key = joobleKey();
+  const { key, shape } = joobleKey();
+  diagnostics.jooble = { key: shape };
   if (!key) throw new Error("skipped: the JOOBLE_API_KEY secret did not reach the workflow");
   const all = [];
+  const log = {};
   let refused = "";
   for (const [keywords, location] of JOOBLE_SEARCHES.slice(0, JOOBLE_BUDGET)) {
     await new Promise((r) => setTimeout(r, 700));
+    const label = `${keywords} @ ${location}`;
     try {
-      const j = await getJSON(`https://jooble.org/api/${key}`, {
-        method: "POST", headers: { "Content-Type": "application/json" },
+      const res = await fetch(`https://jooble.org/api/${encodeURIComponent(key)}`, {
+        method: "POST",
+        headers: { "User-Agent": UA, Accept: "application/json", "Content-Type": "application/json" },
         body: JSON.stringify({ keywords, location, page: "1" }),
+        signal: AbortSignal.timeout(25000),
       });
+      if (!res.ok) {
+        const body = (await res.text().catch(() => "")).split(key).join("<key>").replace(/\s+/g, " ").slice(0, 160);
+        log[label] = `HTTP ${res.status}${body ? `: ${body}` : ""}`;
+        if ([401, 403, 429].includes(res.status)) { refused = log[label]; break; } // key refused or daily limit reached
+        continue;
+      }
+      const j = await res.json();
+      log[label] = (j.jobs || []).length;
       for (const x of j.jobs || []) all.push({
         t: x.title, c: x.company, l: x.location || location, p: x.updated, u: x.link,
         s: x.source ? `Jooble · ${x.source}` : "Jooble", tyHint: `${x.type || ""} ${keywords}`, text: x.snippet,
       });
-    } catch (e) {
-      if (/40[13]|429/.test(e.message)) { refused = e.message; break; } // key refused or daily limit reached
-    }
+    } catch (e) { log[label] = String(e.message).slice(0, 80); }
   }
-  if (!all.length && refused) throw new Error(`Jooble refused the request (${refused})`);
+  diagnostics.jooble.searches = log;
+  if (!all.length && refused) throw new Error(`Jooble refused the request (${refused.slice(0, 60)})`);
   return all;
 }
 
@@ -360,8 +382,8 @@ async function main() {
   const meta = { updated: new Date().toISOString(), total: items.length, byKind: by("k"), byRegion: by("r"), scanned };
   await mkdir(OUT_DIR, { recursive: true });
   await writeFile(new URL("openings.json", OUT_DIR), JSON.stringify({ ...meta, items }));
-  await writeFile(new URL("sources.json", OUT_DIR), JSON.stringify({ ...meta, sources: report, rejected }, null, 1));
-  console.log(JSON.stringify({ ...meta, sources: report, rejected }, null, 1));
+  await writeFile(new URL("sources.json", OUT_DIR), JSON.stringify({ ...meta, sources: report, rejected, diagnostics }, null, 1));
+  console.log(JSON.stringify({ ...meta, sources: report, rejected, diagnostics }, null, 1));
   if (health) {
     console.error(`HEALTH CHECK FAILED: ${health}. The website keeps its previous list.`);
     process.exit(2);
