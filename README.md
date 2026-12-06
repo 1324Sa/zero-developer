@@ -14,6 +14,8 @@ The app opens on a page of blue icons. Each icon opens its own independent secti
 | **Training-to-Employment** | Tamheer, Aramco apprenticeship / vocational / college programs, graduate programs at SABIC, Ma'aden, SEC, stc, Elm, banks, PIF, NEOM and more, plus **live graduate-program, trainee and apprenticeship openings** |
 | **Cooperative Training** | HRDF's co-op platform and the co-op / internship pages of Saudi, Gulf and international companies (filter by Saudi Arabia / Gulf / International), plus **live internship and co-op openings** |
 
+The app refreshes by itself: new data is published every 6 hours, and the app fetches it when it opens, when you switch back to it, and every 30 minutes while it is open. When a newer APK is released, the Android app shows a banner to update.
+
 Search, a Saved list (☆) and English / Arabic are available everywhere. On Android, links open in a Chrome tab so you stay signed in.
 
 ## Editing the lists
