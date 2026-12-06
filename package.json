@@ -1,0 +1,22 @@
+{
+  "name": "zero-developer",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "fetch-openings": "node scripts/fetch-openings.mjs",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/browser": "^9.0.0",
+    "@capacitor/core": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

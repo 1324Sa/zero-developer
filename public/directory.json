@@ -1,0 +1,1508 @@
+{
+ "_note": "0 Developer directory. Three independent main sections. Edit this file to add programs or companies; the app picks up changes on the next website update, with no reinstall. kind=site means the link is the official website (open its Careers/Training page from the menu). r = SA, GULF or INTL.",
+ "sections": [
+  {
+   "id": "courses",
+   "en": "Training Courses",
+   "ar": "الدورات التدريبية",
+   "icon": "courses",
+   "intro": "Courses, bootcamps, executive programs and certifications — from Saudi national platforms, company academies and leading business schools. Tap any card to open its official site.",
+   "introAr": "دورات ومعسكرات وبرامج تنفيذية وشهادات احترافية — من المنصات الوطنية السعودية وأكاديميات الشركات وكليات الأعمال العالمية. اضغط على أي بطاقة لفتح الموقع الرسمي.",
+   "groups": [
+    {
+     "id": "national",
+     "en": "Saudi national platforms",
+     "ar": "المنصات الوطنية السعودية"
+    },
+    {
+     "id": "exec",
+     "en": "Executive & leadership programs",
+     "ar": "البرامج التنفيذية والقيادية"
+    },
+    {
+     "id": "academies",
+     "en": "Company academies (tech)",
+     "ar": "أكاديميات الشركات التقنية"
+    },
+    {
+     "id": "online",
+     "en": "Online learning platforms",
+     "ar": "منصات التعلم الإلكتروني"
+    },
+    {
+     "id": "certs",
+     "en": "Professional certification bodies",
+     "ar": "جهات الشهادات الاحترافية"
+    }
+   ],
+   "items": [
+    {
+     "g": "national",
+     "en": "Doroob (HRDF)",
+     "ar": "دروب (هدف)",
+     "url": "https://doroob.sa/",
+     "note": "Free national e-training platform from HRDF, with certificates.",
+     "noteAr": "منصة التدريب الإلكتروني الوطنية من صندوق تنمية الموارد البشرية، مجانية وبشهادات."
+    },
+    {
+     "g": "national",
+     "en": "FutureX — National eLearning Platform",
+     "ar": "فيوتشر إكس — المنصة الوطنية للتعلم الإلكتروني",
+     "url": "https://futurex.sa/en",
+     "note": "Thousands of courses and learning paths from NeLC and its partners (Coursera, edX, Udacity, LinkedIn Learning).",
+     "noteAr": "آلاف الدورات والمسارات من المركز الوطني للتعليم الإلكتروني وشركائه (كورسيرا، edX، يوداسيتي، لينكدإن ليرننغ)."
+    },
+    {
+     "g": "national",
+     "en": "Tuwaiq Academy",
+     "ar": "أكاديمية طويق",
+     "url": "https://tuwaiq.edu.sa/",
+     "note": "Tech bootcamps and programs in programming, cybersecurity, AI and cloud, often with major tech partners.",
+     "noteAr": "معسكرات وبرامج تقنية في البرمجة والأمن السيبراني والذكاء الاصطناعي والحوسبة السحابية بالشراكة مع كبرى الشركات."
+    },
+    {
+     "g": "national",
+     "en": "SDAIA Academy — Athka X",
+     "ar": "أكاديمية سدايا — منصة أذكى إكس",
+     "url": "https://athkax.sdaia.gov.sa",
+     "note": "Data and AI training programs and bootcamps from the Saudi Data & AI Authority.",
+     "noteAr": "برامج ومعسكرات تدريبية في البيانات والذكاء الاصطناعي من الهيئة السعودية للبيانات والذكاء الاصطناعي."
+    },
+    {
+     "g": "national",
+     "en": "NCA Cybersecurity Bootcamps",
+     "ar": "معسكرات الأمن السيبراني — الهيئة الوطنية",
+     "url": "https://nca.gov.sa/en/cyber-training-and-qualifications/cybersecurity-bootcamps/",
+     "note": "Bootcamps by the National Cybersecurity Authority with SITE for cybersecurity students.",
+     "noteAr": "معسكرات تنظمها الهيئة الوطنية للأمن السيبراني مع الشركة السعودية لتقنية المعلومات لطلاب الأمن السيبراني."
+    },
+    {
+     "g": "national",
+     "en": "Satr (SAFCSP)",
+     "ar": "سطر",
+     "url": "https://satr.codes/",
+     "note": "Programming bootcamps and courses by the Saudi Federation for Cybersecurity, Programming & Drones.",
+     "noteAr": "معسكرات ودورات برمجة من الاتحاد السعودي للأمن السيبراني والبرمجة والدرونز."
+    },
+    {
+     "g": "national",
+     "en": "HRDF — Professional Certificates support",
+     "ar": "هدف — دعم الشهادات الاحترافية",
+     "url": "https://www.hrdf.org.sa/",
+     "note": "HRDF programs that support training and professional certificates for Saudis.",
+     "noteAr": "برامج صندوق تنمية الموارد البشرية لدعم التدريب والشهادات الاحترافية للسعوديين.",
+     "kind": "site"
+    },
+    {
+     "g": "national",
+     "en": "Misk Foundation",
+     "ar": "مؤسسة مسك",
+     "url": "https://misk.org.sa/",
+     "note": "Youth skills, leadership and fellowship programs.",
+     "noteAr": "برامج مهارات وقيادة وزمالات للشباب.",
+     "kind": "site"
+    },
+    {
+     "g": "national",
+     "en": "Rwaq",
+     "ar": "رواق",
+     "url": "https://www.rwaq.org/",
+     "note": "Free Arabic open courses taught by university faculty.",
+     "noteAr": "دورات عربية مفتوحة ومجانية يقدمها أكاديميون."
+    },
+    {
+     "g": "national",
+     "en": "Edraak",
+     "ar": "إدراك",
+     "url": "https://www.edraak.org/",
+     "note": "Free Arabic online courses in many fields.",
+     "noteAr": "دورات عربية مجانية عبر الإنترنت في مجالات متعددة."
+    },
+    {
+     "g": "national",
+     "en": "TVTC",
+     "ar": "المؤسسة العامة للتدريب التقني والمهني",
+     "url": "https://www.tvtc.gov.sa/",
+     "note": "Technical and vocational training colleges and institutes across the Kingdom.",
+     "noteAr": "الكليات والمعاهد التقنية والمهنية في مختلف مناطق المملكة.",
+     "kind": "site"
+    },
+    {
+     "g": "exec",
+     "en": "Institute of Public Administration (IPA)",
+     "ar": "معهد الإدارة العامة",
+     "url": "https://www.ipa.edu.sa/",
+     "note": "Saudi programs in management, leadership and public administration.",
+     "noteAr": "برامج سعودية في الإدارة والقيادة والإدارة العامة.",
+     "kind": "site"
+    },
+    {
+     "g": "exec",
+     "en": "Prince Mohammad bin Salman College (MBSC)",
+     "ar": "كلية الأمير محمد بن سلمان للإدارة وريادة الأعمال",
+     "url": "https://mbsc.edu.sa/",
+     "note": "Business school in KAEC with executive education and leadership programs.",
+     "noteAr": "كلية أعمال في مدينة الملك عبدالله الاقتصادية تقدم برامج تنفيذية وقيادية.",
+     "kind": "site"
+    },
+    {
+     "g": "exec",
+     "en": "KAUST Academy",
+     "ar": "أكاديمية كاوست",
+     "url": "https://www.kaust.edu.sa/",
+     "note": "Bootcamps and programs in AI and advanced technology, from students to executives.",
+     "noteAr": "معسكرات وبرامج في الذكاء الاصطناعي والتقنيات المتقدمة، من الطلاب حتى القياديين.",
+     "kind": "site"
+    },
+    {
+     "g": "exec",
+     "en": "Harvard Business School Executive Education",
+     "ar": "تعليم التنفيذيين — كلية هارفارد للأعمال",
+     "url": "https://www.exed.hbs.edu/",
+     "note": "Leadership, strategy and general management programs.",
+     "noteAr": "برامج في القيادة والاستراتيجية والإدارة العامة."
+    },
+    {
+     "g": "exec",
+     "en": "INSEAD Executive Education",
+     "ar": "تعليم التنفيذيين — إنسياد",
+     "url": "https://www.insead.edu/executive-education",
+     "note": "Campuses in France, Singapore and Abu Dhabi.",
+     "noteAr": "فروع في فرنسا وسنغافورة وأبوظبي."
+    },
+    {
+     "g": "exec",
+     "en": "London Business School Executive Education",
+     "ar": "تعليم التنفيذيين — كلية لندن للأعمال",
+     "url": "https://www.london.edu/executive-education",
+     "note": "Open and custom programs for managers and leaders; has a Dubai centre.",
+     "noteAr": "برامج مفتوحة ومخصصة للمديرين والقياديين، ولها مركز في دبي."
+    },
+    {
+     "g": "exec",
+     "en": "MIT Sloan Executive Education",
+     "ar": "تعليم التنفيذيين — إم آي تي سلون",
+     "url": "https://executive.mit.edu/",
+     "note": "Technology, innovation and management programs.",
+     "noteAr": "برامج في التقنية والابتكار والإدارة."
+    },
+    {
+     "g": "exec",
+     "en": "Wharton Executive Education",
+     "ar": "تعليم التنفيذيين — وارتون",
+     "url": "https://executiveeducation.wharton.upenn.edu/",
+     "note": "Finance, leadership and strategy programs.",
+     "noteAr": "برامج في المالية والقيادة والاستراتيجية."
+    },
+    {
+     "g": "exec",
+     "en": "Stanford GSB Executive Education",
+     "ar": "تعليم التنفيذيين — ستانفورد",
+     "url": "https://www.gsb.stanford.edu/exec-ed",
+     "note": "Leadership and innovation programs, online and on campus.",
+     "noteAr": "برامج القيادة والابتكار حضورياً وعن بُعد."
+    },
+    {
+     "g": "exec",
+     "en": "IMD Business School",
+     "ar": "IMD لتعليم التنفيذيين",
+     "url": "https://www.imd.org/",
+     "note": "Swiss business school focused on executive development.",
+     "noteAr": "كلية أعمال سويسرية متخصصة في تطوير التنفيذيين.",
+     "kind": "site"
+    },
+    {
+     "g": "exec",
+     "en": "Oxford Saïd Executive Education",
+     "ar": "تعليم التنفيذيين — أكسفورد سعيد",
+     "url": "https://www.sbs.ox.ac.uk/programmes/executive-education",
+     "note": "Open programs in leadership, finance and strategy.",
+     "noteAr": "برامج مفتوحة في القيادة والمالية والاستراتيجية."
+    },
+    {
+     "g": "exec",
+     "en": "Cambridge Judge Executive Education",
+     "ar": "تعليم التنفيذيين — كامبريدج جادج",
+     "url": "https://www.jbs.cam.ac.uk/executive-education/",
+     "note": "Programs for managers and senior leaders.",
+     "noteAr": "برامج للمديرين وكبار القياديين."
+    },
+    {
+     "g": "academies",
+     "en": "Google Career Certificates",
+     "ar": "شهادات Google المهنية",
+     "url": "https://grow.google/certificates/",
+     "note": "Data analytics, IT support, project management, UX, cybersecurity and AI.",
+     "noteAr": "تحليل البيانات، الدعم التقني، إدارة المشاريع، تجربة المستخدم، الأمن السيبراني والذكاء الاصطناعي."
+    },
+    {
+     "g": "academies",
+     "en": "Google Cloud Skills Boost",
+     "ar": "Google Cloud Skills Boost",
+     "url": "https://www.cloudskillsboost.google/",
+     "note": "Hands-on Google Cloud labs and learning paths.",
+     "noteAr": "معامل عملية ومسارات تعلم في Google Cloud."
+    },
+    {
+     "g": "academies",
+     "en": "Microsoft Learn",
+     "ar": "مايكروسوفت ليرن",
+     "url": "https://learn.microsoft.com/en-us/training/",
+     "note": "Free training for Azure, AI, Power Platform and Microsoft certifications.",
+     "noteAr": "تدريب مجاني على Azure والذكاء الاصطناعي وPower Platform وشهادات مايكروسوفت."
+    },
+    {
+     "g": "academies",
+     "en": "AWS Skill Builder",
+     "ar": "AWS Skill Builder",
+     "url": "https://skillbuilder.aws/",
+     "note": "Free and paid AWS cloud training, with certification prep.",
+     "noteAr": "تدريب سحابي من AWS مجاني ومدفوع، مع التحضير للشهادات."
+    },
+    {
+     "g": "academies",
+     "en": "Cisco Networking Academy",
+     "ar": "أكاديمية سيسكو للشبكات",
+     "url": "https://www.netacad.com/",
+     "note": "Networking, cybersecurity and IT courses (CCNA path).",
+     "noteAr": "دورات في الشبكات والأمن السيبراني وتقنية المعلومات (مسار CCNA)."
+    },
+    {
+     "g": "academies",
+     "en": "Oracle MyLearn",
+     "ar": "Oracle MyLearn",
+     "url": "https://mylearn.oracle.com/",
+     "note": "Oracle Cloud, database and Java learning paths.",
+     "noteAr": "مسارات تعلم Oracle Cloud وقواعد البيانات وجافا."
+    },
+    {
+     "g": "academies",
+     "en": "IBM SkillsBuild",
+     "ar": "IBM SkillsBuild",
+     "url": "https://skillsbuild.org/",
+     "note": "Free courses in AI, data, cybersecurity and cloud.",
+     "noteAr": "دورات مجانية في الذكاء الاصطناعي والبيانات والأمن السيبراني والسحابة."
+    },
+    {
+     "g": "academies",
+     "en": "Huawei Talent (ICT Academy)",
+     "ar": "هواوي تالنت (أكاديمية ICT)",
+     "url": "https://e.huawei.com/en/talent/",
+     "note": "Huawei ICT courses and HCIA/HCIP certifications.",
+     "noteAr": "دورات هواوي في تقنية المعلومات والاتصالات وشهادات HCIA/HCIP."
+    },
+    {
+     "g": "academies",
+     "en": "SAP Learning",
+     "ar": "SAP Learning",
+     "url": "https://learning.sap.com/",
+     "note": "Free SAP learning journeys and certification prep.",
+     "noteAr": "مسارات تعلم SAP مجانية والتحضير للشهادات."
+    },
+    {
+     "g": "academies",
+     "en": "Salesforce Trailhead",
+     "ar": "Salesforce Trailhead",
+     "url": "https://trailhead.salesforce.com/",
+     "note": "Free Salesforce, CRM and AI learning.",
+     "noteAr": "تعلم مجاني لـ Salesforce وإدارة علاقات العملاء والذكاء الاصطناعي."
+    },
+    {
+     "g": "academies",
+     "en": "NVIDIA Deep Learning Institute",
+     "ar": "معهد NVIDIA للتعلم العميق",
+     "url": "https://www.nvidia.com/en-us/training/",
+     "note": "AI, deep learning and accelerated computing courses.",
+     "noteAr": "دورات في الذكاء الاصطناعي والتعلم العميق والحوسبة المسرّعة."
+    },
+    {
+     "g": "academies",
+     "en": "Fortinet Training Institute",
+     "ar": "معهد فورتينت للتدريب",
+     "url": "https://training.fortinet.com/",
+     "note": "Network security courses and NSE certifications.",
+     "noteAr": "دورات أمن الشبكات وشهادات NSE."
+    },
+    {
+     "g": "academies",
+     "en": "Red Hat Training",
+     "ar": "Red Hat للتدريب",
+     "url": "https://www.redhat.com/en/services/training-and-certification",
+     "note": "Linux, OpenShift and Ansible training and certifications.",
+     "noteAr": "تدريب وشهادات لينكس وOpenShift وAnsible."
+    },
+    {
+     "g": "academies",
+     "en": "Linux Foundation Training",
+     "ar": "تدريب مؤسسة لينكس",
+     "url": "https://training.linuxfoundation.org/",
+     "note": "Kubernetes, Linux and open-source courses and certifications.",
+     "noteAr": "دورات وشهادات Kubernetes ولينكس والمصادر المفتوحة."
+    },
+    {
+     "g": "academies",
+     "en": "Meta Blueprint",
+     "ar": "Meta Blueprint",
+     "url": "https://www.facebook.com/business/learn",
+     "note": "Digital marketing courses and certifications from Meta.",
+     "noteAr": "دورات وشهادات التسويق الرقمي من ميتا."
+    },
+    {
+     "g": "academies",
+     "en": "HubSpot Academy",
+     "ar": "أكاديمية HubSpot",
+     "url": "https://academy.hubspot.com/",
+     "note": "Free marketing, sales and CRM courses.",
+     "noteAr": "دورات مجانية في التسويق والمبيعات وإدارة العملاء."
+    },
+    {
+     "g": "online",
+     "en": "Coursera",
+     "ar": "كورسيرا",
+     "url": "https://www.coursera.org/",
+     "note": "University and company courses, professional certificates and degrees.",
+     "noteAr": "دورات جامعية ومن الشركات، وشهادات مهنية ودرجات علمية."
+    },
+    {
+     "g": "online",
+     "en": "edX",
+     "ar": "edX",
+     "url": "https://www.edx.org/",
+     "note": "Courses from Harvard, MIT and other universities.",
+     "noteAr": "دورات من هارفارد وإم آي تي وجامعات أخرى."
+    },
+    {
+     "g": "online",
+     "en": "Udacity",
+     "ar": "يوداسيتي",
+     "url": "https://www.udacity.com/",
+     "note": "Nanodegrees in programming, data, AI and cloud.",
+     "noteAr": "برامج النانو ديجري في البرمجة والبيانات والذكاء الاصطناعي والسحابة."
+    },
+    {
+     "g": "online",
+     "en": "LinkedIn Learning",
+     "ar": "لينكدإن ليرننغ",
+     "url": "https://www.linkedin.com/learning/",
+     "note": "Business, tech and creative video courses.",
+     "noteAr": "دورات فيديو في الأعمال والتقنية والإبداع."
+    },
+    {
+     "g": "online",
+     "en": "Udemy",
+     "ar": "يوديمي",
+     "url": "https://www.udemy.com/",
+     "note": "Large catalog of low-cost courses.",
+     "noteAr": "مكتبة ضخمة من الدورات بأسعار منخفضة."
+    },
+    {
+     "g": "online",
+     "en": "FutureLearn",
+     "ar": "فيوتشر ليرن",
+     "url": "https://www.futurelearn.com/",
+     "note": "Short courses and microcredentials from UK and global universities.",
+     "noteAr": "دورات قصيرة وشهادات مصغرة من جامعات بريطانية وعالمية."
+    },
+    {
+     "g": "online",
+     "en": "DataCamp",
+     "ar": "داتا كامب",
+     "url": "https://www.datacamp.com/",
+     "note": "Interactive data science, Python, SQL and AI courses.",
+     "noteAr": "دورات تفاعلية في علوم البيانات وبايثون وSQL والذكاء الاصطناعي."
+    },
+    {
+     "g": "online",
+     "en": "Kaggle Learn",
+     "ar": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn",
+     "note": "Free short courses in Python, ML and data visualization.",
+     "noteAr": "دورات قصيرة مجانية في بايثون وتعلم الآلة وتصوير البيانات."
+    },
+    {
+     "g": "online",
+     "en": "freeCodeCamp",
+     "ar": "فري كود كامب",
+     "url": "https://www.freecodecamp.org/",
+     "note": "Free coding curriculum with certifications.",
+     "noteAr": "منهج برمجة مجاني مع شهادات."
+    },
+    {
+     "g": "certs",
+     "en": "PMI (PMP, CAPM)",
+     "ar": "معهد إدارة المشاريع PMI",
+     "url": "https://www.pmi.org/",
+     "note": "Project management certifications.",
+     "noteAr": "شهادات إدارة المشاريع."
+    },
+    {
+     "g": "certs",
+     "en": "CompTIA",
+     "ar": "CompTIA",
+     "url": "https://www.comptia.org/",
+     "note": "A+, Network+, Security+ and other IT certifications.",
+     "noteAr": "شهادات A+ وNetwork+ وSecurity+ وغيرها."
+    },
+    {
+     "g": "certs",
+     "en": "ISC2 (CISSP, CC)",
+     "ar": "ISC2",
+     "url": "https://www.isc2.org/",
+     "note": "Cybersecurity certifications, including the free entry-level CC.",
+     "noteAr": "شهادات الأمن السيبراني، ومنها شهادة CC المبتدئة المجانية."
+    },
+    {
+     "g": "certs",
+     "en": "ISACA (CISA, CISM)",
+     "ar": "ISACA",
+     "url": "https://www.isaca.org/",
+     "note": "IT audit, governance and security certifications.",
+     "noteAr": "شهادات التدقيق والحوكمة وأمن المعلومات."
+    },
+    {
+     "g": "certs",
+     "en": "SOCPA",
+     "ar": "الهيئة السعودية للمراجعين والمحاسبين",
+     "url": "https://socpa.org.sa/",
+     "note": "Saudi accounting and auditing professional fellowships and exams.",
+     "noteAr": "الزمالات والاختبارات المهنية السعودية في المحاسبة والمراجعة.",
+     "kind": "site"
+    },
+    {
+     "g": "certs",
+     "en": "CFA Institute",
+     "ar": "معهد CFA",
+     "url": "https://www.cfainstitute.org/",
+     "note": "Investment and finance certifications.",
+     "noteAr": "شهادات الاستثمار والمالية."
+    },
+    {
+     "g": "certs",
+     "en": "ACCA",
+     "ar": "ACCA",
+     "url": "https://www.accaglobal.com/",
+     "note": "Global accounting qualification.",
+     "noteAr": "مؤهل المحاسبة العالمي."
+    },
+    {
+     "g": "certs",
+     "en": "SHRM",
+     "ar": "SHRM",
+     "url": "https://www.shrm.org/",
+     "note": "HR certifications (SHRM-CP, SHRM-SCP).",
+     "noteAr": "شهادات الموارد البشرية."
+    },
+    {
+     "g": "certs",
+     "en": "CIPD",
+     "ar": "CIPD",
+     "url": "https://www.cipd.org/",
+     "note": "HR and people-development qualifications.",
+     "noteAr": "مؤهلات الموارد البشرية وتطوير الأفراد."
+    },
+    {
+     "g": "certs",
+     "en": "Saudi Council of Engineers",
+     "ar": "الهيئة السعودية للمهندسين",
+     "url": "https://www.saudieng.sa/",
+     "note": "Engineering accreditation and professional development.",
+     "noteAr": "الاعتماد المهني والتطوير للمهندسين.",
+     "kind": "site"
+    }
+   ]
+  },
+  {
+   "id": "tte",
+   "en": "Training-to-Employment",
+   "ar": "التدريب المنتهي بالتوظيف",
+   "icon": "tte",
+   "intro": "Programs where you train first and are then hired — apprenticeships, graduate development programs and Tamheer. Most open once or twice a year, so check each page regularly.",
+   "introAr": "برامج تتدرب فيها أولاً ثم تتوظف — برامج التلمذة المهنية وتطوير الخريجين وتمهير. أغلبها يفتح مرة أو مرتين في السنة، فتابع صفحاتها باستمرار.",
+   "groups": [
+    {
+     "id": "national",
+     "en": "National programs",
+     "ar": "البرامج الوطنية"
+    },
+    {
+     "id": "energy",
+     "en": "Energy, mining & industry",
+     "ar": "الطاقة والتعدين والصناعة"
+    },
+    {
+     "id": "tech",
+     "en": "Technology & telecom",
+     "ar": "التقنية والاتصالات"
+    },
+    {
+     "id": "bank",
+     "en": "Banking & finance",
+     "ar": "البنوك والمالية"
+    },
+    {
+     "id": "giga",
+     "en": "PIF & giga-projects",
+     "ar": "صندوق الاستثمارات والمشاريع الكبرى"
+    },
+    {
+     "id": "other",
+     "en": "Aviation, food & other sectors",
+     "ar": "الطيران والأغذية وقطاعات أخرى"
+    },
+    {
+     "id": "global",
+     "en": "International companies in Saudi Arabia",
+     "ar": "شركات عالمية في السعودية"
+    }
+   ],
+   "items": [
+    {
+     "g": "national",
+     "en": "Tamheer — Graduate Development (HRDF)",
+     "ar": "تمهير — تطوير الخريجين (هدف)",
+     "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/graduate-development/",
+     "note": "On-the-job training for Saudi graduates at government and private employers, with a monthly allowance.",
+     "noteAr": "تدريب على رأس العمل للخريجين السعوديين في الجهات الحكومية والخاصة بمكافأة شهرية."
+    },
+    {
+     "g": "national",
+     "en": "Jadarat",
+     "ar": "جدارات",
+     "url": "https://jadarat.sa/",
+     "note": "National employment portal; training and graduate programs are announced here too.",
+     "noteAr": "المنصة الوطنية للتوظيف، وتُعلن فيها أيضاً برامج التدريب والخريجين."
+    },
+    {
+     "g": "national",
+     "en": "Tuwaiq Academy bootcamps",
+     "ar": "معسكرات أكاديمية طويق",
+     "url": "https://tuwaiq.edu.sa/",
+     "note": "Some bootcamps are run with employers and end in job offers for top trainees.",
+     "noteAr": "بعض المعسكرات تُقام مع جهات توظيف وتنتهي بعروض وظيفية للمتميزين."
+    },
+    {
+     "g": "national",
+     "en": "TVTC — Strategic partnership institutes",
+     "ar": "التدريب التقني — معاهد الشراكات الاستراتيجية",
+     "url": "https://www.tvtc.gov.sa/",
+     "note": "Institutes run with industry that train high-school graduates for jobs with partner companies.",
+     "noteAr": "معاهد بالشراكة مع القطاع الخاص تؤهل خريجي الثانوية للعمل لدى الشركات الشريكة.",
+     "kind": "site"
+    },
+    {
+     "g": "energy",
+     "en": "Aramco — Apprenticeship Program (APNE)",
+     "ar": "أرامكو — برنامج التلمذة المهنية",
+     "url": "https://www.aramco.com/en/careers/saudi-applicants/non-employee-programs/high-school-and-diploma-graduates/apne",
+     "note": "Trains Saudi high-school graduates for entry-level jobs at Aramco.",
+     "noteAr": "يؤهل خريجي الثانوية السعوديين لوظائف مبتدئة في أرامكو."
+    },
+    {
+     "g": "energy",
+     "en": "Aramco — Vocational College Graduates (VCGNEP)",
+     "ar": "أرامكو — برنامج خريجي الكليات المهنية",
+     "url": "https://www.aramco.com/en/careers/saudi-applicants/non-employee-programs/high-school-and-diploma-graduates/vcgnep",
+     "note": "For technical, industrial and IPA diploma graduates.",
+     "noteAr": "لخريجي الكليات التقنية والصناعية ومعهد الإدارة العامة."
+    },
+    {
+     "g": "energy",
+     "en": "Aramco — College Degree Program (CDPNE)",
+     "ar": "أرامكو — برنامج الابتعاث الجامعي",
+     "url": "https://aramco.com/en/careers/saudi-applicants/non-employee-programs/college-programs",
+     "note": "Scholarship for top high-school graduates, then a professional job at Aramco.",
+     "noteAr": "ابتعاث للمتفوقين من خريجي الثانوية ثم وظيفة مهنية في أرامكو."
+    },
+    {
+     "g": "energy",
+     "en": "SABIC",
+     "ar": "سابك",
+     "url": "https://www.sabic.com/en/careers",
+     "note": "Graduate and operator training programs (e.g. Tadarruj) appear on its careers page.",
+     "noteAr": "برامج الخريجين والتدريب الأساسي للتشغيل (مثل تدرّج) تُعلن في صفحة التوظيف."
+    },
+    {
+     "g": "energy",
+     "en": "Ma'aden",
+     "ar": "معادن",
+     "url": "https://www.maaden.com.sa/",
+     "note": "Training-to-employment with the Saudi Mining Polytechnic and graduate programs.",
+     "noteAr": "تدريب منتهي بالتوظيف مع المعهد السعودي التقني للتعدين وبرامج الخريجين.",
+     "kind": "site"
+    },
+    {
+     "g": "energy",
+     "en": "Saudi Electricity Company (SEC)",
+     "ar": "الشركة السعودية للكهرباء",
+     "url": "https://jobs.se.com.sa/",
+     "note": "Apprenticeship and graduate programs are posted on its jobs site.",
+     "noteAr": "برامج التلمذة والخريجين تُنشر في بوابة التوظيف."
+    },
+    {
+     "g": "energy",
+     "en": "ACWA Power",
+     "ar": "أكوا باور",
+     "url": "https://careers.acwapower.com/",
+     "note": "Graduate and development programs in power and water.",
+     "noteAr": "برامج خريجين وتطوير في الطاقة والمياه."
+    },
+    {
+     "g": "tech",
+     "en": "stc",
+     "ar": "stc",
+     "url": "https://careers.stc.com.sa/",
+     "note": "Graduate development and training programs across stc group companies.",
+     "noteAr": "برامج تطوير الخريجين والتدريب في شركات مجموعة stc."
+    },
+    {
+     "g": "tech",
+     "en": "Elm",
+     "ar": "علم",
+     "url": "https://career.elm.sa/elm",
+     "note": "Graduate and training programs in tech and digital services.",
+     "noteAr": "برامج خريجين وتدريب في التقنية والخدمات الرقمية."
+    },
+    {
+     "g": "tech",
+     "en": "Mobily",
+     "ar": "موبايلي",
+     "url": "https://careers.mobily.com.sa/en/job-search-results/",
+     "note": "Graduate programs and training announcements.",
+     "noteAr": "برامج الخريجين وإعلانات التدريب."
+    },
+    {
+     "g": "tech",
+     "en": "SITE",
+     "ar": "الشركة السعودية لتقنية المعلومات",
+     "url": "https://site.sa/",
+     "note": "Graduate development programs in cybersecurity and IT.",
+     "noteAr": "برامج تطوير الخريجين في الأمن السيبراني وتقنية المعلومات.",
+     "kind": "site"
+    },
+    {
+     "g": "tech",
+     "en": "SDAIA",
+     "ar": "سدايا",
+     "url": "https://careers.sdaia.gov.sa/jobs",
+     "note": "Data & AI programs, scholarships and early-career roles.",
+     "noteAr": "برامج وابتعاث ووظائف بداية مسار في البيانات والذكاء الاصطناعي."
+    },
+    {
+     "g": "tech",
+     "en": "MCIT",
+     "ar": "وزارة الاتصالات وتقنية المعلومات",
+     "url": "https://careers.mcit.gov.sa/en/",
+     "note": "Ministry careers, including programs for graduates.",
+     "noteAr": "التوظيف في الوزارة، ويشمل برامج الخريجين."
+    },
+    {
+     "g": "bank",
+     "en": "Saudi Central Bank (SAMA)",
+     "ar": "البنك المركزي السعودي (ساما)",
+     "url": "https://www.sama.gov.sa/",
+     "note": "Runs graduate and young-professional programs.",
+     "noteAr": "يطرح برامج للخريجين والمهنيين الواعدين.",
+     "kind": "site"
+    },
+    {
+     "g": "bank",
+     "en": "Al Rajhi Bank",
+     "ar": "مصرف الراجحي",
+     "url": "https://careers.alrajhibank.com.sa/",
+     "note": "Graduate development and banking training programs.",
+     "noteAr": "برامج تطوير الخريجين والتدريب المصرفي."
+    },
+    {
+     "g": "bank",
+     "en": "Saudi National Bank (SNB)",
+     "ar": "البنك الأهلي السعودي",
+     "url": "https://www.alahli.com/",
+     "note": "Graduate programs are announced on its site.",
+     "noteAr": "برامج الخريجين تُعلن في موقعه.",
+     "kind": "site"
+    },
+    {
+     "g": "bank",
+     "en": "Riyad Bank",
+     "ar": "بنك الرياض",
+     "url": "https://careers.riyadbank.com/",
+     "note": "Graduate and development programs.",
+     "noteAr": "برامج الخريجين والتطوير."
+    },
+    {
+     "g": "bank",
+     "en": "SAB",
+     "ar": "البنك السعودي الأول",
+     "url": "https://www.sab.com/en/about-us/careers/",
+     "note": "Careers and graduate programs; also runs SAB Digital Academy.",
+     "noteAr": "التوظيف وبرامج الخريجين، ويدير أكاديمية ساب الرقمية."
+    },
+    {
+     "g": "giga",
+     "en": "Public Investment Fund (PIF)",
+     "ar": "صندوق الاستثمارات العامة",
+     "url": "https://www.pif.gov.sa/en/careers",
+     "note": "Graduate development programs at PIF.",
+     "noteAr": "برامج تطوير الخريجين في الصندوق."
+    },
+    {
+     "g": "giga",
+     "en": "NEOM",
+     "ar": "نيوم",
+     "url": "https://www.neom.com/en-us/careers/",
+     "note": "Graduate and early-career programs.",
+     "noteAr": "برامج الخريجين وبداية المسار المهني."
+    },
+    {
+     "g": "giga",
+     "en": "ROSHN",
+     "ar": "روشن",
+     "url": "https://roshn.sa/careers",
+     "note": "Graduate and co-op programs in real estate development.",
+     "noteAr": "برامج الخريجين والتدريب في التطوير العقاري."
+    },
+    {
+     "g": "giga",
+     "en": "Red Sea Global",
+     "ar": "البحر الأحمر الدولية",
+     "url": "https://www.redseaglobal.com/en/",
+     "note": "Vocational training that ends in employment (hospitality and operations).",
+     "noteAr": "تدريب مهني منتهي بالتوظيف (الضيافة والتشغيل).",
+     "kind": "site"
+    },
+    {
+     "g": "other",
+     "en": "Saudia",
+     "ar": "السعودية (الخطوط الجوية)",
+     "url": "https://careers.saudia.com/",
+     "note": "Cadet pilot, engineering and graduate programs.",
+     "noteAr": "برامج الطيارين المتدربين والهندسة والخريجين."
+    },
+    {
+     "g": "other",
+     "en": "Riyadh Air",
+     "ar": "طيران الرياض",
+     "url": "https://careers-riyadhair.icims.com/jobs",
+     "note": "Cadet and early-career programs.",
+     "noteAr": "برامج المتدربين وبداية المسار."
+    },
+    {
+     "g": "other",
+     "en": "Almarai",
+     "ar": "المراعي",
+     "url": "https://www.almarai.com/",
+     "note": "Training-to-employment and graduate programs.",
+     "noteAr": "برامج تدريب منتهي بالتوظيف وتطوير الخريجين.",
+     "kind": "site"
+    },
+    {
+     "g": "global",
+     "en": "SAP — Young Professionals KSA",
+     "ar": "SAP — برنامج المهنيين الشباب",
+     "url": "https://jobs.sap.com/",
+     "note": "Graduate program for Saudi graduates (search “Young Professionals”).",
+     "noteAr": "برنامج للخريجين السعوديين (ابحث عن Young Professionals)."
+    },
+    {
+     "g": "global",
+     "en": "Accenture",
+     "ar": "أكسنتشر",
+     "url": "https://www.accenture.com/sa-en/careers",
+     "note": "Graduate and analyst programs in Saudi Arabia.",
+     "noteAr": "برامج الخريجين والمحللين في السعودية."
+    },
+    {
+     "g": "global",
+     "en": "Huawei",
+     "ar": "هواوي",
+     "url": "https://career.huawei.com/",
+     "note": "Graduate and ICT talent programs.",
+     "noteAr": "برامج الخريجين والمواهب التقنية."
+    },
+    {
+     "g": "global",
+     "en": "Microsoft",
+     "ar": "مايكروسوفت",
+     "url": "https://careers.microsoft.com/",
+     "note": "Early-career and graduate roles.",
+     "noteAr": "وظائف الخريجين وبداية المسار."
+    },
+    {
+     "g": "global",
+     "en": "Amazon & AWS",
+     "ar": "أمازون وAWS",
+     "url": "https://www.amazon.jobs/en/search?base_query=graduate&loc_query=Saudi%20Arabia",
+     "note": "Graduate roles in Saudi Arabia.",
+     "noteAr": "وظائف الخريجين في السعودية."
+    }
+   ]
+  },
+  {
+   "id": "coop",
+   "en": "Cooperative Training",
+   "ar": "التدريب التعاوني",
+   "icon": "coop",
+   "intro": "Co-op and internship programs at Saudi, Gulf and international companies. Tap a company to open its official internship or careers page.",
+   "introAr": "برامج التدريب التعاوني والتدريب الصيفي في الشركات السعودية والخليجية والعالمية. اضغط على الشركة لفتح صفحة التدريب أو التوظيف الرسمية.",
+   "groups": [
+    {
+     "id": "national",
+     "en": "National co-op platform",
+     "ar": "المنصة الوطنية للتدريب التعاوني"
+    },
+    {
+     "id": "sa",
+     "en": "Saudi companies & entities",
+     "ar": "الشركات والجهات السعودية"
+    },
+    {
+     "id": "sastart",
+     "en": "Saudi tech companies & startups",
+     "ar": "شركات التقنية والناشئة السعودية"
+    },
+    {
+     "id": "gulf",
+     "en": "Gulf companies",
+     "ar": "الشركات الخليجية"
+    },
+    {
+     "id": "intl",
+     "en": "International companies",
+     "ar": "الشركات العالمية"
+    }
+   ],
+   "items": [
+    {
+     "g": "national",
+     "en": "HRDF — Cooperative Training",
+     "ar": "هدف — التدريب التعاوني",
+     "url": "https://www.hrdf.org.sa/en/products-and-services/programs/individuals/training/cooperative-training/",
+     "note": "Employers publish their co-op openings here; university students apply with National Access (Nafath).",
+     "noteAr": "تنشر الجهات فرص التدريب التعاوني هنا، ويتقدم الطلاب عبر النفاذ الوطني.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Aramco — University Internship Program",
+     "ar": "أرامكو — برنامج التدريب الجامعي",
+     "url": "https://www.aramco.com/en/careers/saudi-applicants/non-employee-programs/university-and-vocational-college-internship-programs/university-internship-program",
+     "note": "Co-op for top Saudi university students in KSA or abroad; application windows open each term.",
+     "noteAr": "تدريب تعاوني للطلاب السعوديين المتفوقين داخل المملكة وخارجها؛ يفتح التسجيل كل فصل.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "SABIC — Co-op",
+     "ar": "سابك — التدريب التعاوني",
+     "url": "https://www.sabic.com/en/careers",
+     "note": "Co-op for university and college students in Riyadh, Jubail and Yanbu.",
+     "noteAr": "تدريب تعاوني لطلاب الجامعات والكليات في الرياض والجبيل وينبع.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "stc",
+     "ar": "stc",
+     "url": "https://careers.stc.com.sa/",
+     "note": "Co-op training for university students.",
+     "noteAr": "تدريب تعاوني لطلاب الجامعات.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Elm",
+     "ar": "علم",
+     "url": "https://career.elm.sa/elm",
+     "note": "Co-op intakes several times a year.",
+     "noteAr": "دفعات تدريب تعاوني عدة مرات في السنة.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Mobily",
+     "ar": "موبايلي",
+     "url": "https://careers.mobily.com.sa/en/job-search-results/",
+     "note": "Co-op program each semester.",
+     "noteAr": "برنامج تدريب تعاوني كل فصل.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Saudi Electricity Company (SEC)",
+     "ar": "الشركة السعودية للكهرباء",
+     "url": "https://jobs.se.com.sa/",
+     "note": "Co-op for engineering and business students.",
+     "noteAr": "تدريب تعاوني لطلاب الهندسة والإدارة.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Ma'aden",
+     "ar": "معادن",
+     "url": "https://www.maaden.com.sa/",
+     "note": "Co-op in mining and metals.",
+     "noteAr": "تدريب تعاوني في التعدين والمعادن.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sa",
+     "en": "ACWA Power",
+     "ar": "أكوا باور",
+     "url": "https://careers.acwapower.com/",
+     "note": "Internships in power and water.",
+     "noteAr": "تدريب في الطاقة والمياه.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "SDAIA",
+     "ar": "سدايا",
+     "url": "https://careers.sdaia.gov.sa/jobs",
+     "note": "Co-op in data and AI.",
+     "noteAr": "تدريب تعاوني في البيانات والذكاء الاصطناعي.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "MCIT",
+     "ar": "وزارة الاتصالات وتقنية المعلومات",
+     "url": "https://careers.mcit.gov.sa/en/",
+     "note": "Ministry co-op and training opportunities.",
+     "noteAr": "فرص التدريب التعاوني في الوزارة.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Public Investment Fund (PIF)",
+     "ar": "صندوق الاستثمارات العامة",
+     "url": "https://www.pif.gov.sa/en/careers",
+     "note": "Internships for Saudi students.",
+     "noteAr": "تدريب للطلاب السعوديين.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "NEOM",
+     "ar": "نيوم",
+     "url": "https://www.neom.com/en-us/careers/",
+     "note": "Internships across NEOM sectors.",
+     "noteAr": "تدريب في قطاعات نيوم.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "ROSHN",
+     "ar": "روشن",
+     "url": "https://roshn.sa/careers",
+     "note": "Co-op program with a monthly allowance.",
+     "noteAr": "برنامج تدريب تعاوني بمكافأة شهرية.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Red Sea Global",
+     "ar": "البحر الأحمر الدولية",
+     "url": "https://www.redseaglobal.com/en/",
+     "note": "Internships and co-op.",
+     "noteAr": "تدريب صيفي وتعاوني.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sa",
+     "en": "Al Rajhi Bank",
+     "ar": "مصرف الراجحي",
+     "url": "https://careers.alrajhibank.com.sa/",
+     "note": "Co-op in banking.",
+     "noteAr": "تدريب تعاوني في القطاع المصرفي.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Riyad Bank",
+     "ar": "بنك الرياض",
+     "url": "https://careers.riyadbank.com/",
+     "note": "Co-op in banking.",
+     "noteAr": "تدريب تعاوني في القطاع المصرفي.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "SAB",
+     "ar": "البنك السعودي الأول",
+     "url": "https://www.sab.com/en/about-us/careers/",
+     "note": "Internships and co-op.",
+     "noteAr": "تدريب صيفي وتعاوني.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Saudi National Bank (SNB)",
+     "ar": "البنك الأهلي السعودي",
+     "url": "https://www.alahli.com/",
+     "note": "Co-op in banking.",
+     "noteAr": "تدريب تعاوني في القطاع المصرفي.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sa",
+     "en": "Saudia",
+     "ar": "السعودية (الخطوط الجوية)",
+     "url": "https://careers.saudia.com/",
+     "note": "Co-op and internships in aviation.",
+     "noteAr": "تدريب تعاوني في الطيران.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "Riyadh Air",
+     "ar": "طيران الرياض",
+     "url": "https://careers-riyadhair.icims.com/jobs",
+     "note": "Internships in aviation.",
+     "noteAr": "تدريب في الطيران.",
+     "r": "SA"
+    },
+    {
+     "g": "sa",
+     "en": "KAUST",
+     "ar": "كاوست",
+     "url": "https://www.kaust.edu.sa/",
+     "note": "Research internships for students.",
+     "noteAr": "تدريب بحثي للطلاب.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sa",
+     "en": "Zain KSA",
+     "ar": "زين السعودية",
+     "url": "https://sa.zain.com/",
+     "note": "Co-op in telecom.",
+     "noteAr": "تدريب تعاوني في الاتصالات.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sastart",
+     "en": "Careem",
+     "ar": "كريم",
+     "url": "https://job-boards.greenhouse.io/careem",
+     "note": "Internships in tech and operations.",
+     "noteAr": "تدريب في التقنية والعمليات.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Tamara",
+     "ar": "تمارا",
+     "url": "https://job-boards.greenhouse.io/tamara",
+     "note": "Fintech internships.",
+     "noteAr": "تدريب في التقنية المالية.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Lean Technologies",
+     "ar": "لين للتقنية",
+     "url": "https://jobs.ashbyhq.com/leantech",
+     "note": "Fintech internships.",
+     "noteAr": "تدريب في التقنية المالية.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Salla",
+     "ar": "سلة",
+     "url": "https://apply.workable.com/salla/",
+     "note": "E-commerce platform internships.",
+     "noteAr": "تدريب في منصة التجارة الإلكترونية.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Foodics",
+     "ar": "فودكس",
+     "url": "https://apply.workable.com/foodics/",
+     "note": "Restaurant-tech internships.",
+     "noteAr": "تدريب في تقنيات المطاعم.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Lucidya",
+     "ar": "لوسيديا",
+     "url": "https://apply.workable.com/lucidya/",
+     "note": "AI and customer-experience internships.",
+     "noteAr": "تدريب في الذكاء الاصطناعي وتجربة العملاء.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Unifonic",
+     "ar": "يونيفونك",
+     "url": "https://unifonic.recruitee.com/",
+     "note": "Cloud communications internships.",
+     "noteAr": "تدريب في الاتصالات السحابية.",
+     "r": "SA"
+    },
+    {
+     "g": "sastart",
+     "en": "Tabby",
+     "ar": "تابي",
+     "url": "https://tabby.ai/en-SA",
+     "note": "Fintech internships.",
+     "noteAr": "تدريب في التقنية المالية.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "sastart",
+     "en": "HUMAIN",
+     "ar": "هيوماين",
+     "url": "https://humain.ai",
+     "note": "AI company (PIF) — early-career roles.",
+     "noteAr": "شركة ذكاء اصطناعي (صندوق الاستثمارات) — فرص بداية المسار.",
+     "r": "SA",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "ADNOC (UAE)",
+     "ar": "أدنوك (الإمارات)",
+     "url": "https://www.adnoc.ae/en/careers",
+     "note": "Internships and graduate programs in energy.",
+     "noteAr": "تدريب وبرامج خريجين في الطاقة.",
+     "r": "GULF"
+    },
+    {
+     "g": "gulf",
+     "en": "Emirates Group (UAE)",
+     "ar": "مجموعة الإمارات",
+     "url": "https://www.emiratesgroupcareers.com/",
+     "note": "Internships and graduate programs in aviation.",
+     "noteAr": "تدريب وبرامج خريجين في الطيران.",
+     "r": "GULF"
+    },
+    {
+     "g": "gulf",
+     "en": "Etihad Airways (UAE)",
+     "ar": "الاتحاد للطيران",
+     "url": "https://careers.etihad.com/",
+     "note": "Aviation careers and cadet programs.",
+     "noteAr": "وظائف الطيران وبرامج المتدربين.",
+     "r": "GULF"
+    },
+    {
+     "g": "gulf",
+     "en": "e& (UAE)",
+     "ar": "إي آند (الإمارات)",
+     "url": "https://www.eand.com/",
+     "note": "Telecom internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين في الاتصالات.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "du (UAE)",
+     "ar": "دو (الإمارات)",
+     "url": "https://www.du.ae/",
+     "note": "Telecom internships.",
+     "noteAr": "تدريب في الاتصالات.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Mubadala (UAE)",
+     "ar": "مبادلة (الإمارات)",
+     "url": "https://www.mubadala.com/",
+     "note": "Investment internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين في الاستثمار.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "DEWA (UAE)",
+     "ar": "هيئة كهرباء ومياه دبي",
+     "url": "https://www.dewa.gov.ae/",
+     "note": "Internships in utilities.",
+     "noteAr": "تدريب في المرافق.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Emirates NBD (UAE)",
+     "ar": "بنك الإمارات دبي الوطني",
+     "url": "https://www.emiratesnbd.com/",
+     "note": "Banking internships.",
+     "noteAr": "تدريب مصرفي.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "QatarEnergy (Qatar)",
+     "ar": "قطر للطاقة",
+     "url": "https://www.qatarenergy.qa/",
+     "note": "Energy careers and internships.",
+     "noteAr": "وظائف وتدريب في الطاقة.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Qatar Airways (Qatar)",
+     "ar": "الخطوط الجوية القطرية",
+     "url": "https://careers.qatarairways.com/",
+     "note": "Aviation careers and cadet programs.",
+     "noteAr": "وظائف الطيران وبرامج المتدربين.",
+     "r": "GULF"
+    },
+    {
+     "g": "gulf",
+     "en": "Ooredoo (Qatar)",
+     "ar": "أوريدو (قطر)",
+     "url": "https://www.ooredoo.com/",
+     "note": "Telecom internships.",
+     "noteAr": "تدريب في الاتصالات.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Kuwait Oil Company (Kuwait)",
+     "ar": "شركة نفط الكويت",
+     "url": "https://www.kockw.com/",
+     "note": "Energy training and careers.",
+     "noteAr": "التدريب والتوظيف في الطاقة.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Bapco Energies (Bahrain)",
+     "ar": "بابكو إنرجيز (البحرين)",
+     "url": "https://www.bapcoenergies.com/",
+     "note": "Energy careers and training.",
+     "noteAr": "وظائف وتدريب في الطاقة.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "PDO (Oman)",
+     "ar": "تنمية نفط عمان",
+     "url": "https://www.pdo.co.om/",
+     "note": "Energy careers and training.",
+     "noteAr": "وظائف وتدريب في الطاقة.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "gulf",
+     "en": "Omantel (Oman)",
+     "ar": "عمانتل",
+     "url": "https://www.omantel.om/",
+     "note": "Telecom careers.",
+     "noteAr": "وظائف في الاتصالات.",
+     "r": "GULF",
+     "kind": "site"
+    },
+    {
+     "g": "intl",
+     "en": "Google — Students",
+     "ar": "جوجل — الطلاب",
+     "url": "https://www.google.com/about/careers/applications/students/",
+     "note": "Internships and student programs worldwide.",
+     "noteAr": "تدريب وبرامج طلابية حول العالم.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Microsoft",
+     "ar": "مايكروسوفت",
+     "url": "https://careers.microsoft.com/",
+     "note": "Internships for students and recent graduates (search “intern”).",
+     "noteAr": "تدريب للطلاب وحديثي التخرج (ابحث عن intern).",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Amazon & AWS",
+     "ar": "أمازون وAWS",
+     "url": "https://www.amazon.jobs/en/search?base_query=intern",
+     "note": "Internships worldwide.",
+     "noteAr": "تدريب حول العالم.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Meta — Students",
+     "ar": "ميتا — الطلاب",
+     "url": "https://www.metacareers.com/careerprograms/students",
+     "note": "Internships in engineering, data and design.",
+     "noteAr": "تدريب في الهندسة والبيانات والتصميم.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Apple — Students",
+     "ar": "أبل — الطلاب",
+     "url": "https://www.apple.com/careers/us/students.html",
+     "note": "Internships and student roles.",
+     "noteAr": "تدريب ووظائف طلابية.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "NVIDIA — University recruiting",
+     "ar": "إنفيديا — التوظيف الجامعي",
+     "url": "https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/",
+     "note": "Internships in AI, hardware and software.",
+     "noteAr": "تدريب في الذكاء الاصطناعي والعتاد والبرمجيات.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "IBM",
+     "ar": "IBM",
+     "url": "https://www.ibm.com/careers",
+     "note": "Internships and early-professional programs.",
+     "noteAr": "تدريب وبرامج المهنيين الجدد.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Oracle",
+     "ar": "أوراكل",
+     "url": "https://careers.oracle.com/",
+     "note": "Internships and graduate roles.",
+     "noteAr": "تدريب ووظائف للخريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "SAP",
+     "ar": "SAP",
+     "url": "https://jobs.sap.com/",
+     "note": "Internships worldwide (search “intern”).",
+     "noteAr": "تدريب حول العالم (ابحث عن intern).",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Cisco",
+     "ar": "سيسكو",
+     "url": "https://jobs.cisco.com/",
+     "note": "Internships and university programs.",
+     "noteAr": "تدريب وبرامج جامعية.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Huawei",
+     "ar": "هواوي",
+     "url": "https://career.huawei.com/",
+     "note": "Internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Siemens",
+     "ar": "سيمنز",
+     "url": "https://jobs.siemens.com/",
+     "note": "Internships in engineering and tech.",
+     "noteAr": "تدريب في الهندسة والتقنية.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Schneider Electric",
+     "ar": "شنايدر إلكتريك",
+     "url": "https://careers.se.com/",
+     "note": "Internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Shell",
+     "ar": "شل",
+     "url": "https://www.shell.com/careers.html",
+     "note": "Internships and graduate programs in energy.",
+     "noteAr": "تدريب وبرامج خريجين في الطاقة.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Deloitte",
+     "ar": "ديلويت",
+     "url": "https://www.deloitte.com/global/en/careers.html",
+     "note": "Internships in consulting, audit and tax (Middle East offices too).",
+     "noteAr": "تدريب في الاستشارات والمراجعة والضرائب (ولها مكاتب في الشرق الأوسط).",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "PwC",
+     "ar": "برايس ووترهاوس كوبرز",
+     "url": "https://www.pwc.com/gx/en/careers.html",
+     "note": "Internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "EY",
+     "ar": "إرنست ويونغ",
+     "url": "https://www.ey.com/en_gl/careers",
+     "note": "Internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "KPMG",
+     "ar": "كي بي إم جي",
+     "url": "https://kpmg.com/xx/en/careers.html",
+     "note": "Internships and graduate programs.",
+     "noteAr": "تدريب وبرامج خريجين.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "McKinsey & Company",
+     "ar": "ماكنزي",
+     "url": "https://www.mckinsey.com/careers",
+     "note": "Internships for students.",
+     "noteAr": "تدريب للطلاب.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "BCG",
+     "ar": "بي سي جي",
+     "url": "https://careers.bcg.com/",
+     "note": "Internships for students.",
+     "noteAr": "تدريب للطلاب.",
+     "r": "INTL"
+    },
+    {
+     "g": "intl",
+     "en": "Accenture",
+     "ar": "أكسنتشر",
+     "url": "https://www.accenture.com/sa-en/careers",
+     "note": "Internships and graduate roles.",
+     "noteAr": "تدريب ووظائف للخريجين.",
+     "r": "INTL"
+    }
+   ]
+  }
+ ]
+}

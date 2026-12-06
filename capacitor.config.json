@@ -1,0 +1,7 @@
+{
+  "appId": "com.saleh.zerodeveloper",
+  "appName": "0 Developer",
+  "webDir": "dist",
+  "backgroundColor": "#030407",
+  "android": { "backgroundColor": "#030407" }
+}
