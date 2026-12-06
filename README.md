@@ -20,15 +20,18 @@ Search, a Saved list (☆) and English / Arabic are available everywhere. On And
 All programs and companies live in `public/directory.json` (three sections, each with groups and items). Add or edit an item and push; the website and the app pick it up on the next update — no reinstall.
 
 ## Live openings
-`.github/workflows/update-site.yml` runs `scripts/fetch-openings.mjs` every 6 hours. It reads employers' own career boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee — company list in `sources/employers.json`) and public feeds (The Muse internships, Remotive, Arbeitnow, and optionally Jooble and Adzuna), and keeps only:
+`.github/workflows/update-site.yml` runs `scripts/fetch-openings.mjs` every 6 hours. It reads employers' own career boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee — company list in `sources/employers.json`) and public feeds (Remotive, Arbeitnow, Jobicy, Himalayas, Remote OK, and optionally Jooble and Adzuna), and keeps only:
 - **Co-op / internship** openings (intern, internship, co-op, working student, summer analyst, تدريب تعاوني…)
 - **Training-to-employment** openings (graduate program, trainee, apprentice, new grad, تمهير، تطوير الخريجين…)
 
 Staff roles that merely mention interns ("Internship Program Manager") are skipped. Postings that ask for fees, use chat-app or short links, have passed their deadline or are older than 90 days are removed, as are medical/nursing roles.
 
-Optional secrets for wider Saudi/Gulf coverage: `JOOBLE_API_KEY`, `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` (the same free keys used in Director Jobs work here).
+Optional secrets for wider Saudi/Gulf coverage: `JOOBLE_API_KEY` (the bare key or the full `https://jooble.org/api/...` address), `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` (the same free keys used in Director Jobs work here).
 
 ## Build
 - Vite + TypeScript; the Android app is packaged with Capacitor 9 (`com.saleh.zerodeveloper`).
 - `npm run fetch-openings` collects openings locally. `npm run dev` previews the site.
 - On every push, GitHub Actions builds the APK and publishes it as a release (`.github/workflows/android-apk.yml`).
+
+## Link check
+Each update also checks every link in `public/directory.json` and publishes the result at `/data/links.json` (ok / blocked by the site / broken).

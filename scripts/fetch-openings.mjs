@@ -195,19 +195,41 @@ async function arbeitnow() {
 }
 
 
-async function themuse() {
-  // The Muse lets us ask for internships directly.
+// The Muse was dropped: its API refuses GitHub's servers (HTTP 403).
+
+async function jobicy() {
+  const j = await getJSON("https://jobicy.com/api/v2/remote-jobs?count=100");
+  return (j.jobs || []).map((x) => ({
+    t: x.jobTitle, c: x.companyName, l: `Remote — ${x.jobGeo || "Anywhere"}`, remote: true, p: x.pubDate, u: x.url,
+    s: "Jobicy", catHint: [].concat(x.jobIndustry || []).join(" "), tyHint: [].concat(x.jobType || []).join(" "),
+    sal: x.annualSalaryMin ? `${x.annualSalaryMin}–${x.annualSalaryMax || ""} ${x.salaryCurrency || ""}/yr` : null, text: x.jobExcerpt,
+  }));
+}
+
+async function himalayas() {
   const all = [];
-  for (let page = 0; page < 20; page++) {
-    const j = await getJSON(`https://www.themuse.com/api/public/jobs?page=${page}&level=Internship&descending=true`);
-    for (const x of j.results || []) all.push({
-      t: x.name, c: x.company?.name, l: (x.locations || []).map((l) => l.name).join(" / "),
-      remote: (x.locations || []).some((l) => /remote/i.test(l.name)), p: x.publication_date,
-      u: x.refs?.landing_page, s: "The Muse", tyHint: "internship", text: x.contents,
+  for (let offset = 0; offset < 600; offset += 20) {
+    const j = await getJSON(`https://himalayas.app/jobs/api?limit=20&offset=${offset}`);
+    const jobs = j.jobs || [];
+    for (const x of jobs) all.push({
+      t: x.title, c: x.companyName,
+      l: `Remote — ${(x.locationRestrictions || []).join(", ") || "Worldwide"}`, remote: true,
+      p: x.pubDate, d: x.expiryDate, u: x.applicationLink || x.guid, s: "Himalayas",
+      catHint: (x.categories || []).join(" "), tyHint: x.employmentType,
+      sal: x.minSalary ? `${x.minSalary}–${x.maxSalary || ""} ${x.currency || ""}` : null, text: x.excerpt,
     });
-    if (page + 1 >= (j.page_count || 0)) break;
+    if (jobs.length < 20) break;
   }
   return all;
+}
+
+async function remoteok() {
+  const j = await getJSON("https://remoteok.com/api");
+  return (Array.isArray(j) ? j : []).filter((x) => x && x.id && x.position).map((x) => ({
+    t: x.position, c: x.company, l: `Remote — ${x.location || "Worldwide"}`, remote: true, p: x.date,
+    u: x.apply_url || x.url, s: "Remote OK", catHint: (x.tags || []).join(" "),
+    sal: x.salary_min ? `${x.salary_min}–${x.salary_max || ""} USD/yr` : null, text: x.description,
+  }));
 }
 
 // Optional (free key): searches for internships and graduate programs in Saudi Arabia, the Gulf and abroad.
@@ -219,10 +241,19 @@ const JOOBLE_SEARCHES = [
   ["internship", "Kuwait"], ["internship", "Bahrain"], ["internship", "Muscat"], ["internship", "London"],
   ["graduate scheme", "United Kingdom"], ["internship", "Germany"],
 ];
+// The secret may hold the bare key or the full API address (https://jooble.org/api/<key>).
+function joobleKey() {
+  let v = String(env.JOOBLE_API_KEY || env.JOOBLE_API_KEY_SA || "").trim().replace(/^["']|["']$/g, "");
+  const m = v.match(/jooble\.org\/api\/([^/?#\s]+)/i);
+  if (m) v = m[1];
+  return v.replace(/[/\s]+$/g, "");
+}
+
 async function jooble() {
-  const key = env.JOOBLE_API_KEY;
-  if (!key) throw new Error("skipped: add a JOOBLE_API_KEY secret to enable");
+  const key = joobleKey();
+  if (!key) throw new Error("skipped: the JOOBLE_API_KEY secret did not reach the workflow");
   const all = [];
+  let refused = "";
   for (const [keywords, location] of JOOBLE_SEARCHES.slice(0, JOOBLE_BUDGET)) {
     await new Promise((r) => setTimeout(r, 700));
     try {
@@ -234,8 +265,11 @@ async function jooble() {
         t: x.title, c: x.company, l: x.location || location, p: x.updated, u: x.link,
         s: x.source ? `Jooble · ${x.source}` : "Jooble", tyHint: `${x.type || ""} ${keywords}`, text: x.snippet,
       });
-    } catch (e) { if (/429/.test(e.message)) break; }
+    } catch (e) {
+      if (/40[13]|429/.test(e.message)) { refused = e.message; break; } // key refused or daily limit reached
+    }
   }
+  if (!all.length && refused) throw new Error(`Jooble refused the request (${refused})`);
   return all;
 }
 
@@ -283,7 +317,7 @@ async function main() {
   report["Employer career boards"] = { ok: true, found: employerItems.length, boards: hits.sort() };
 
   const feeds = await Promise.all([
-    runSource("The Muse (internships)", themuse), runSource("Remotive", remotive), runSource("Arbeitnow", arbeitnow),
+    runSource("Remotive", remotive), runSource("Jobicy", jobicy), runSource("Himalayas", himalayas), runSource("Remote OK", remoteok), runSource("Arbeitnow", arbeitnow),
     runSource("Jooble", jooble), runSource("Adzuna", adzuna),
   ]);
 
