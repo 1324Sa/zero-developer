@@ -234,13 +234,15 @@ async function remoteok() {
 }
 
 // Optional (free key): searches for internships and graduate programs in Saudi Arabia, the Gulf and abroad.
-const JOOBLE_BUDGET = 18;
+// A free Jooble key allows about 100 requests a day and may be shared with Director Jobs (up to 80 a day),
+// so 0 Developer searches Jooble at most once every JOOBLE_EVERY_HOURS, with a small budget, and keeps
+// the previous Jooble openings in between.
+const JOOBLE_BUDGET = 12;
+const JOOBLE_EVERY_HOURS = 22;
 const JOOBLE_SEARCHES = [
-  ["internship", "Saudi Arabia"], ["cooperative training", "Saudi Arabia"], ["co-op", "Riyadh"], ["graduate program", "Saudi Arabia"],
-  ["trainee", "Saudi Arabia"], ["internship", "Riyadh"], ["internship", "Jeddah"], ["internship", "Dammam"],
-  ["internship", "Dubai"], ["internship", "Abu Dhabi"], ["graduate program", "Dubai"], ["internship", "Doha"],
-  ["internship", "Kuwait"], ["internship", "Bahrain"], ["internship", "Muscat"], ["internship", "London"],
-  ["graduate scheme", "United Kingdom"], ["internship", "Germany"],
+  ["internship", "Saudi Arabia"], ["cooperative training", "Saudi Arabia"], ["graduate program", "Saudi Arabia"], ["trainee", "Saudi Arabia"],
+  ["internship", "Riyadh"], ["internship", "Jeddah"], ["internship", "Dammam"], ["internship", "Dubai"],
+  ["internship", "Abu Dhabi"], ["graduate program", "Dubai"], ["internship", "Doha"], ["internship", "Kuwait"],
 ];
 // The secret may hold the bare key or the full API address (https://jooble.org/api/<key>).
 // Only the key's shape (never the key) is written to the report, so a mistyped key can be spotted.
@@ -338,9 +340,15 @@ async function main() {
   const employerItems = res.flat().filter(Boolean);
   report["Employer career boards"] = { ok: true, found: employerItems.length, boards: hits.sort() };
 
+  let previous = null;
+  try { previous = await getJSON(LIVE); } catch { /* first run */ }
+  const lastJooble = previous?.joobleFetchedAt ? Date.parse(previous.joobleFetchedAt) : 0;
+  const joobleDue = env.FORCE_JOOBLE === "1" || !lastJooble || Date.now() - lastJooble > JOOBLE_EVERY_HOURS * 36e5;
+  const joobleSource = joobleDue ? jooble : async () => { throw new Error(`waiting: searched ${Math.round((Date.now() - lastJooble) / 36e5)}h ago, searches once a day (previous results kept)`); };
+
   const feeds = await Promise.all([
     runSource("Remotive", remotive), runSource("Jobicy", jobicy), runSource("Himalayas", himalayas), runSource("Remote OK", remoteok), runSource("Arbeitnow", arbeitnow),
-    runSource("Jooble", jooble), runSource("Adzuna", adzuna),
+    runSource("Jooble", joobleSource), runSource("Adzuna", adzuna),
   ]);
 
   const today = new Date().toISOString().slice(0, 10);
@@ -371,15 +379,25 @@ async function main() {
     items.push(it);
   }
 
-  let previousTotal = 0;
-  try { previousTotal = (await getJSON(LIVE)).total || 0; } catch { /* first run */ }
+  const joobleOk = report.Jooble?.ok && report.Jooble.found > 0;
+  // A failed search (e.g. daily limit) leaves the date unchanged, so the next update tries again.
+  const joobleFetchedAt = joobleOk ? new Date().toISOString() : previous?.joobleFetchedAt || null;
+  if (!joobleOk && previous?.items) {
+    let kept = 0;
+    for (const j of previous.items) {
+      if (!String(j.s).startsWith("Jooble") || seenUrl.has(j.u) || (j.d && j.d < today) || (j.p && j.p < cutoff) || isClinical(j.t)) continue;
+      seenUrl.add(j.u); items.push(j); kept++;
+    }
+    report.Jooble.keptFromLastSearch = kept;
+  }
+  const previousTotal = previous?.total || 0;
   const health = items.length < 20 ? `only ${items.length} openings found`
     : previousTotal >= 100 && items.length < previousTotal * 0.4 ? `openings dropped from ${previousTotal} to ${items.length}` : null;
 
   const rank = { SA: 0, GULF: 1, REMOTE: 2, INTL: 3 };
   items.sort((a, b) => rank[a.r] - rank[b.r] || (b.p || "").localeCompare(a.p || ""));
   const by = (f) => items.reduce((m, j) => ((m[j[f]] = (m[j[f]] || 0) + 1), m), {});
-  const meta = { updated: new Date().toISOString(), total: items.length, byKind: by("k"), byRegion: by("r"), scanned };
+  const meta = { updated: new Date().toISOString(), total: items.length, byKind: by("k"), byRegion: by("r"), scanned, joobleFetchedAt };
   await mkdir(OUT_DIR, { recursive: true });
   await writeFile(new URL("openings.json", OUT_DIR), JSON.stringify({ ...meta, items }));
   await writeFile(new URL("sources.json", OUT_DIR), JSON.stringify({ ...meta, sources: report, rejected, diagnostics }, null, 1));
