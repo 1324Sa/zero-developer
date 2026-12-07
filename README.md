@@ -14,7 +14,7 @@ The app opens on a page of blue icons. Each icon opens its own independent secti
 | **Training-to-Employment** | Tamheer, Aramco apprenticeship / vocational / college programs, graduate programs at SABIC, Ma'aden, SEC, stc, Elm, banks, PIF, NEOM and more, plus **live graduate-program, trainee and apprenticeship openings** |
 | **Cooperative Training** | HRDF's co-op platform and the co-op / internship pages of Saudi, Gulf and international companies (filter by Saudi Arabia / Gulf / International), plus **live internship and co-op openings** |
 
-The app refreshes by itself: new data is published every 6 hours, and the app fetches it when it opens, when you switch back to it, and every 30 minutes while it is open. When a newer APK is released, the Android app shows a banner to update.
+The app refreshes by itself: new data is published about every 2 hours, and the app fetches it when it opens, when you switch back to it, and every 30 minutes while it is open. When a newer APK is released, the Android app shows a banner to update.
 
 Search, a Saved list (☆) and English / Arabic are available everywhere. On Android, links open in a Chrome tab so you stay signed in.
 
@@ -22,7 +22,7 @@ Search, a Saved list (☆) and English / Arabic are available everywhere. On And
 All programs and companies live in `public/directory.json` (three sections, each with groups and items). Add or edit an item and push; the website and the app pick it up on the next update — no reinstall.
 
 ## Live openings
-`.github/workflows/update-site.yml` runs `scripts/fetch-openings.mjs` every 6 hours. It reads employers' own career boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee — company list in `sources/employers.json`) and public feeds (Remotive, Arbeitnow, Jobicy, Himalayas, Remote OK, and optionally Jooble and Adzuna), and keeps only:
+`.github/workflows/update-site.yml` runs `scripts/fetch-openings.mjs` every 2 hours (Jooble is searched once a day). It reads employers' own career boards (Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee — company list in `sources/employers.json`) and public feeds (Remotive, Arbeitnow, Jobicy, Himalayas, Remote OK, and optionally Jooble and Adzuna), and keeps only:
 - **Co-op / internship** openings (intern, internship, co-op, working student, summer analyst, تدريب تعاوني…)
 - **Training-to-employment** openings (graduate program, trainee, apprentice, new grad, تمهير، تطوير الخريجين…)
 
